@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регион Холод — Мастерская холода</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>❄️ Регион Холод</h1>
+                <p class="tagline">Ваш надёжный партнёр в мире холода</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="main container">
+        <section class="hero">
+            <h2>Профессиональные услуги по холодильному оборудованию</h2>
+            <p class="subtitle">Монтаж, обслуживание, ремонт. Работаем для бизнеса с 2005 года.</p>
+            <button id="ctaButton" class="button">Получить консультацию</button>
+            <p id="demoMessage" class="demo-message"></p>
+        </section>
+
+        <section class="services">
+            <h3>Наши ключевые услуги</h3>
+            <div class="cards">
+                <div class="card">
+                    <h4>Холодильные камеры</h4>
+                    <p>Проектирование и установка камер любого объёма.</p>
+                </div>
+                <div class="card">
+                    <h4>Торговое оборудование</h4>
+                    <p>Продажа и сервис витрин, моноблоков, сплит-систем.</p>
+                </div>
+                <div class="card">
+                    <h4>Системы вентиляции</h4>
+                    <p>Монтаж и наладка климатических комплексов.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <h3>Регион Холод в цифрах</h3>
+            <p>Нажмите на кнопку, чтобы увидеть наши достижения:</p>
+            <button id="showStatsButton" class="button button-secondary">Показать статистику</button>
+            <ul id="statsList" class="stats-list"></ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>📍 Калининград, ул. Нарвская, д. 54, корп. 5</p>
+            <p>📞 <a href="tel:+79814757847">+7 (981) 475-78-47</a></p>
+            <p>© <span id="currentYear"></span> ООО «Регион Холод». Практический проект.</p>
+        </div>
+    </footer>
+
+    <!-- Подключаем JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
